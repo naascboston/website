@@ -37,16 +37,64 @@
   <p>The Boston Area Chapter also places a strong emphasis on building impactful relationships with local institutions and organizations. Through these partnerships, we seek to be a resource for the Boston community while identifying ways to celebrate Spelman alumnae who are making a difference in the area. We believe in uplifting one another and recognizing the achievements of local alumnae who serve our community. Together, we aim to celebrate, support, and inspire each other while contributing to the growth and development of both our alumnae and the community at large.</p>
 </div>
 <div class="band"><div class="wrap">
-  <h2>Our Premier Events</h2>
-  <div class="grid">
+  <h2>A Glimpse of Our Events</h2>
+  <!-- <div class="grid">
    <article class="card"><h3>Blueprint Girls Conference</h3><p>An empowering day of leadership, mentorship, and community for girls ages 14–18.</p><a class="btn" href="blueprint.html">Learn More</a></article>
    <article class="card"><h3>Martha’s Vineyard: Spelman Sisters’ Week</h3><p>Fellowship, fundraising, and service in support of Spelman and the Vineyard community.</p><a class="btn" href="martha-vineyard.html">Learn More</a></article>
    <article class="card"><h3>Founders Celebration</h3><p>A biennial celebration of our founders in Athol, MA, honoring Sophia B. Packard &amp; Harriet E. Giles.</p><a class="btn" href="founders-celebration.html">Learn More</a></article>
+  </div> -->
+ <style>
+  .carousel {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+  .track {
+    display: flex;
+    width: 400%;
+    height: 100%;
+    animation: slide 16s infinite;
+  }
+  .track img {
+    width: 25%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .carousel:hover .track {
+    animation-play-state: paused;
+  }
+  @keyframes slide {
+    0%, 20%   { transform: translateX(0); }
+    25%, 45%  { transform: translateX(-25%); }
+    50%, 70%  { transform: translateX(-50%); }
+    75%, 95%  { transform: translateX(-75%); }
+    100%      { transform: translateX(0); }
+  }
+</style>
+
+<div class="carousel">
+  <div class="track">
+    <img src="photos/aboutphoto1.png" alt="Photo 1">
+    <img src="photos/aboutphoto2.png" alt="Photo 2">
+    <img src="photos/aboutphoto3.png" alt="Photo 3">
+    <img src="photos/aboutphoto4.png" alt="Photo 4">
+    <img src="photos/aboutphoto5.png" alt="Photo 5">
   </div>
+</div>
 </div></div>
 <div class="wrap">
   <h2>Our Sponsors</h2>
-  <ul class="sponsor-list"><li>Sponsor 1</li><li>Sponsor 2</li><li>Sponsor 3</li><li>Sponsor 4</li></ul>
+  <ul class="sponsor-list">
+    <li>TJMAX</li>
+    <li>Sorrel & Lime</li>
+    <li>Boston Vulcans Firefighters Society</li>
+    <li>McKenzie Family</li>
+    <li>Talisa on Main</li>
+    <li>The Mix</li>
+  </ul>
 </div>
 </main>
 
