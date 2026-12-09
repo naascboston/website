@@ -70,12 +70,12 @@ function card(p) {
   var r = document.createElement("p");
   r.textContent = p.role;
   d.append(ph, h, r);
-  if (p.bio) {
-    var hint = document.createElement("p");
-    hint.className = "hint";
-    hint.textContent = "Click photo for bio";
-    d.appendChild(hint);
-  }
+  // if (p.bio) {
+  //   var hint = document.createElement("p");
+  //   hint.className = "hint";
+  //   hint.textContent = "Click photo for bio";
+  //   d.appendChild(hint);
+  // }
   return d;
 }
 
