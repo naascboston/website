@@ -12,7 +12,7 @@ var eboard = [
 
 var chairs = [
   {name:"Charlotte Frazier C’1995", role:"Membership Chair", photo:""},
-  {name:"Margaret Asante", role:"Parliamentarian", photo:"photos/margaret-asante.jpg"}
+  {name:"Margaret Asante, ESQ C'2012", role:"Parliamentarian", photo:"photos/margaret-asante.jpg"}
 ];
 
 var past = [
